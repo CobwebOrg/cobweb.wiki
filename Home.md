@@ -1,6 +1,7 @@
 COBWEB is an effort by the California Digital Library ([CDL](http://www.cdlib.org/)), [Harvard Library](http://library.harvard.edu/), and [UCLA Library](http://www.library.ucla.edu/) to create a collaborative collection development platform supporting the creation of comprehensive web archives by coordinating the independent activities of the web archiving community. 
 
 For more context about Cobweb, visit our homepage here: http://www.cdlib.org/cobweb/
+
 To follow active development of Cobweb, visit this repository: https://github.com/CobwebOrg/cobweb-django
 
 # Our Vision for the Future
